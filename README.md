@@ -49,15 +49,14 @@ Wazuh SIEM provides centralized visibility into security
 events, authentication failures, and suspicious activity
 across monitored endpoints.
 
-![Security Monitoring](screenshots/security-monitoring.png)
-
+![Security Monitoring](security-monitoring.png)
 ### 2. Windows Automated Threat Detection & Response
 
 Wazuh SIEM detects repeated Windows authentication failures,
 correlates suspicious activity, and triggers configured
 Windows firewall containment through Wazuh Active Response.
 
-![Windows Detection and Response](screenshots/windows-detection-response.png)
+![Windows Detection and Response](windows-detection-response.png)
 
 ### 3. Linux Threat Detection & Automated Containment
 
@@ -65,7 +64,7 @@ Wazuh detects suspicious SSH authentication activity and
 records automated Linux firewall blocking and unblocking
 actions through Active Response.
 
-![Linux Active Response](screenshots/linux-active-response.png)
+![Linux Active Response](linux-active-response.png)
 
 ### 4. Security Orchestration & Automated Notification
 
@@ -73,7 +72,7 @@ The NexaShield n8n workflow receives security events through
 a webhook, evaluates configured conditions, prepares incident
 information, and sends automated security notifications.
 
-![n8n SOAR Workflow](screenshots/n8n-soar-workflow.png)
+![n8n SOAR Workflow](n8n-soar-workflow.png)
 
 ### 5. Cross-Platform SOC Incident Notifications
 
@@ -82,7 +81,7 @@ Windows and Linux security events are processed through n8n
 to generate reports containing incident details, affected
 endpoints, and reported containment status.
 
-![Cross-Platform Incident Notifications](screenshots/cross-platform-incident-notifications.png)
+![Incident Notifications](cross-platform-incident-notifications.png)
 
 ---
 
